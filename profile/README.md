@@ -20,9 +20,9 @@ licensing, documentation and support are available at
 
 Command-line tools packaged by Itefix, free to download and use. See all at [itefix.net/free-tools](https://itefix.net/free-tools).
 
-- **[Copssh Client](https://itefix.net/copssh-client/)** — Windows build of the OpenSSH client, with ssh-copy-id and autossh included
-- **[CowAxess](https://itefix.net/cowaxess/)** — Windows web log analyzer based on GoAccess
-- **[cwRsync](https://itefix.net/cwrsync/)** — Rsync client for Windows
-- **[itmux](https://itefix.net/itmux/)** — Windows port of tmux, bundled with a terminal and SSH client
-- **[Logwot8](https://itefix.net/logwot8/)** — Windows log rotation tool, comparable to logrotate
-- **[wincdu](https://itefix.net/wincdu/)** — Windows disk usage analyzer, comparable to ncdu
+- **[Copssh Client](https://itefix.net/copssh-client)** — Windows build of the OpenSSH client, with ssh-copy-id and autossh included
+- **[CowAxess](https://itefix.net/cowaxess)** — Windows web log analyzer based on GoAccess
+- **[cwRsync](https://itefix.net/cwrsync)** — Rsync client for Windows
+- **[itmux](https://itefix.net/itmux)** — Windows port of tmux, bundled with a terminal and SSH client
+- **[Logwot8](https://itefix.net/logwot8)** — Windows log rotation tool, comparable to logrotate
+- **[wincdu](https://itefix.net/wincdu)** — Windows disk usage analyzer, comparable to ncdu
