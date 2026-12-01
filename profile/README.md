@@ -25,4 +25,5 @@ Command-line tools packaged by Itefix, free to download and use. See all at [ite
 - **[cwRsync](https://itefix.net/cwrsync)** — Rsync client for Windows
 - **[itmux](https://itefix.net/itmux)** — Windows port of tmux, bundled with a terminal and SSH client
 - **[Logwot8](https://itefix.net/logwot8)** — Windows log rotation tool, comparable to logrotate
+- **[Rsync Client Helper GUI](https://itefix.net/rsync-client-helper-gui)** — Graphical interface for building and running rsync commands
 - **[wincdu](https://itefix.net/wincdu)** — Windows disk usage analyzer, comparable to ncdu
